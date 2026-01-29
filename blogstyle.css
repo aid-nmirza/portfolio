@@ -1,0 +1,79 @@
+body {
+    font-family: "Computer Modern", "Times New Roman", Times, serif;
+    font-size: 11pt;
+    color: #000;
+}
+
+.box {
+    max-width: 8.27in;
+    margin: 0.75in auto;
+    padding: 0.75in;
+    line-height: 1.3;
+}
+
+.titlesmall {
+    text-align: center;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    font-size: 1.73em;
+    font-weight: bold;
+    color: #6074b9;
+    margin: 0 0 4pt 0;
+}
+
+.header p {
+    margin: 0;
+}
+
+.header a {
+    color: #1E3A8A;
+    text-decoration: none;
+}
+
+.header a:hover {
+    text-decoration: underline;
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 1.09em;
+    font-weight: bold;
+    color: #6074b9;
+    margin: 12pt 0 10pt 0;
+    padding-bottom: 2px;
+    border-bottom: 1px solid #6074b9;
+}
+
+h3 {
+    font-weight: bold;
+    margin: 8pt 0 4pt 0;
+    font-size: 1em;
+}
+
+p {
+    margin: 0 0 10px 0;
+}
+
+a {
+    color: #1E3A8A;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+img {
+  width: 100%;
+  padding-bottom: 20px;
+}

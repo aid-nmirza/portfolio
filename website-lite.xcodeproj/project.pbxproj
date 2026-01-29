@@ -6,10 +6,19 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXFileReference section */
+		54EFDD812F2B993F00C9F765 /* index.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = index.html; sourceTree = "<group>"; };
+		54EFDD822F2B9D1700C9F765 /* blog.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = blog.html; sourceTree = "<group>"; };
+		54EFDD832F2B9D8400C9F765 /* blogstyle.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = blogstyle.css; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
 /* Begin PBXGroup section */
 		54EFDD7A2F2B993800C9F765 = {
 			isa = PBXGroup;
 			children = (
+				54EFDD812F2B993F00C9F765 /* index.html */,
+				54EFDD822F2B9D1700C9F765 /* blog.html */,
+				54EFDD832F2B9D8400C9F765 /* blogstyle.css */,
 			);
 			sourceTree = "<group>";
 		};
